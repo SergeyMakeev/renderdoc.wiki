@@ -8,7 +8,7 @@ FBX Exporter solves systems of linear equations to reconstruct a 3d scene from v
 
 # Installation Instructions
 
-Download and unzip [FBX Exporter beta.](https://github.com/SergeyMakeev/renderdoc/releases/download/beta2/RenderDoc_0.35_FbxExport_beta2_x64.zip) Run the RenderdocUI.exe from the folder where you unzipped downloaded archive.
+Download and unzip [FBX Exporter beta2.](https://github.com/SergeyMakeev/renderdoc/releases/download/beta2/RenderDoc_0.35_FbxExport_beta2_x64.zip) Run the RenderdocUI.exe from the folder where you unzipped downloaded archive.
 
 # How to use the FBX Exporter?
 
